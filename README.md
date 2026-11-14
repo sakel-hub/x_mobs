@@ -4,7 +4,7 @@
 [![ContentDB Downloads](https://content.luanti.org/packages/SaKeL/x_mobs/shields/downloads/)](https://content.luanti.org/packages/SaKeL/x_mobs/)
 ![Luanti](https://img.shields.io/badge/Luanti-5.17%2B-5599ff.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.txt)
-[![Media License: CC-BY 4.0](https://img.shields.io/badge/Media-CC_BY_4.0-lightgrey.svg)](LICENSE.txt)
+[![Media License: CC-BY-SA 4.0](https://img.shields.io/badge/Media-CC_BY--SA_4.0-lightgrey.svg)](LICENSE.txt)
 ![AI-Assisted](https://img.shields.io/badge/AI--assisted-gray)
 
 ![X Mobs](screenshot.png)
@@ -799,7 +799,7 @@ This package adheres to an **AI-Assisted** development model under strict human 
 ## License
 
 - Code: MIT (see [LICENSE.txt](LICENSE.txt))
-- 3D Models & Animations: MIT (converted/reworked models derived from DuckGo) & CC-BY-4.0 (original models by SaKeL; see [LICENSE.txt](LICENSE.txt))
+- 3D Models & Animations: CC BY-SA 4.0 (converted/reworked models derived from DuckGo) & CC-BY-4.0 (original models by SaKeL; see [LICENSE.txt](LICENSE.txt))
 - Textures: CC BY-SA 4.0 (DuckGo) & CC-BY-4.0 (original textures and VFX particle sheets by SaKeL; see [LICENSE.txt](LICENSE.txt))
-- Audio: CC0 1.0 Universal, CC-BY-4.0, & MIT (see [LICENSE.txt](LICENSE.txt))
+- Audio: CC0 1.0 Universal, CC BY 4.0, CC BY 3.0, CC BY-SA 4.0, & MIT (see [LICENSE.txt](LICENSE.txt))
 

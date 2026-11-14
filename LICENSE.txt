@@ -43,9 +43,9 @@ Authored by SaKeL:
 - models/x_mobs_crown_skull_sovereign.glb, models/x_mobs_chestplate_skull_sovereign.glb, models/x_mobs_sleeve_l_skull_sovereign.glb, models/x_mobs_sleeve_r_skull_sovereign.glb, models/x_mobs_leggings_l_skull_sovereign.glb, models/x_mobs_leggings_r_skull_sovereign.glb, models/x_mobs_boot_l_skull_sovereign.glb, models/x_mobs_boot_r_skull_sovereign.glb, models/x_mobs_shield_skull_sovereign.glb: Original modular 3D low-poly voxel armor models featuring ossified skull crown, articulated ribcage carapace, segmented bone greaves, sabatons, and skull boss kite shield authored by SaKeL.
 - models/x_mobs_helmet_crystal_aegis.glb, models/x_mobs_chestplate_crystal_aegis.glb, models/x_mobs_sleeve_l_crystal_aegis.glb, models/x_mobs_sleeve_r_crystal_aegis.glb, models/x_mobs_leggings_l_crystal_aegis.glb, models/x_mobs_leggings_r_crystal_aegis.glb, models/x_mobs_boot_l_crystal_aegis.glb, models/x_mobs_boot_r_crystal_aegis.glb, models/x_mobs_shield_resonant_prism.glb: Original modular 3D low-poly voxel armor models featuring multi-faceted crystal crown, floating prismatic shoulder clusters, prism greaves, resonant sabatons, and geometric prism shield authored by SaKeL.
 
-#### Converted & Reworked 3D Models (MIT License)
+#### Converted & Reworked 3D Models (CC BY-SA 4.0)
 Converted to Blender and glTF 2.0 with reworked animations, bone hierarchies, and optimizations by SaKeL:
-- Models derived from **Ethereal Bosses (Reworked)** by DuckGo (MIT License, Copyright (c) 2024 DuckGo):
+- Models derived from **Ethereal Bosses (Reworked)** by DuckGo (CC BY-SA 4.0, Copyright (c) 2024 DuckGo):
   - models/x_mobs_crazy_mushroom.glb: Converted and animated from `crazymushrrom.b3d`.
   - models/x_mobs_elder.glb: Converted and animated from `elder.b3d` with custom 5-track animation suite (stand, asymmetrical limping walk with cane, kinetic hurt flinch, grounded side defeat collapse death, and expanding pre-detonation swell explode).
   - models/x_mobs_frosty_queen.glb: Converted and animated from `frosty_queen.b3d` with custom 7-track animation suite (stand, walk, run, punch, shoot, die, hurt).
@@ -53,7 +53,7 @@ Converted to Blender and glTF 2.0 with reworked animations, bone hierarchies, an
   - models/x_mobs_heated_sword.glb: Converted and animated from `heated_sword.b3d` with custom 8-track animation suite (stand, walk, run, punch, punch2, shoot, die, hurt).
   - models/x_mobs_monster_guardian.glb: Converted and animated from `ice_monster_guardian.b3d`.
   - models/x_mobs_natureguardian.glb: Converted and animated from `natureguardian.b3d`.
-- Models derived from **Forgotten Monsters (Reworked)** by DuckGo (MIT License, Copyright (c) 2024 DuckGo):
+- Models derived from **Forgotten Monsters (Reworked)** by DuckGo (CC BY-SA 4.0, Copyright (c) 2024 DuckGo):
   - models/x_mobs_arrow.glb: Projectile model adapted and converted from `skullarc_arrow.obj`.
   - models/x_mobs_bug.glb: Converted and animated from `bug.b3d`.
   - models/x_mobs_glowler.glb: Converted and animated from `glowler.b3d` with reworked 6-track canonical animation suite (idle, walk, run, attack, shoot, death) authored by SaKeL.
@@ -68,7 +68,7 @@ Converted to Blender and glTF 2.0 with reworked animations, bone hierarchies, an
 
 #### Original Blender Project Files (CC-BY-4.0)
 Authored by SaKeL:
-- assets/poster.blend: Original Blender project file for promotional artwork.
+- assets/x_mobs_poster.blend: Original Blender project file for promotional artwork.
 - assets/x_mobs_armored_bug.blend: Original Blender project file.
 - assets/x_mobs_chasm_weaver.blend: Original Blender project file with 15-bone armature rig and 6-track canonical animation suite (idle, walk, run, attack, shoot, death) authored by SaKeL.
 - assets/x_mobs_crypt_stalker.blend: Original Blender project file with 8-track canonical animation suite.
@@ -81,9 +81,9 @@ Authored by SaKeL:
 - assets/x_mobs_void_strider.blend: Original Blender project file with 17-bone armature rig and 7-track canonical animation suite (idle, walk, run, attack, shoot, hurt, death) authored by SaKeL.
 - assets/armor/x_mobs_armor_character.blend: Original unified 3D Blender project file containing all 36 modular legendary armor piece meshes across 4 complete sets rigged to the Luanti character armature with UV-wrapped packed pixel-art textures authored by SaKeL.
 
-#### Converted & Reworked Blender Project Files (MIT License)
+#### Converted & Reworked Blender Project Files (CC BY-SA 4.0)
 Converted from B3D/OBJ formats, restructured, rigged, and animated by SaKeL:
-- Assets derived from **Ethereal Bosses (Reworked)** by DuckGo (MIT License, Copyright (c) 2024 DuckGo):
+- Assets derived from **Ethereal Bosses (Reworked)** by DuckGo (CC BY-SA 4.0, Copyright (c) 2024 DuckGo):
   - assets/x_mobs_crazy_mushroom.blend: Converted from `crazymushrrom.b3d`.
   - assets/x_mobs_elder.blend: Converted from `elder.b3d` with reworked 5-track animation suite (stand, walk limping with cane, hurt flinch, death collapse, and explode expanding swell).
   - assets/x_mobs_frosty_queen.blend: Converted from `frosty_queen.b3d` with reworked 7-track animation suite (stand, walk, run, punch, shoot, die, hurt).
@@ -92,11 +92,10 @@ Converted from B3D/OBJ formats, restructured, rigged, and animated by SaKeL:
   - assets/x_mobs_monster_guardian.blend: Converted from `ice_monster_guardian.b3d`.
   - assets/x_mobs_natureguardian.blend: Converted from `natureguardian.b3d`.
   - assets/x_mobs_zoio_de_lula.blend: Converted from `zoio_de_lula.b3d`.
-- Assets derived from **Forgotten Monsters (Reworked)** by DuckGo (MIT License, Copyright (c) 2024 DuckGo):
+- Assets derived from **Forgotten Monsters (Reworked)** by DuckGo (CC BY-SA 4.0, Copyright (c) 2024 DuckGo):
   - assets/x_mobs_arrow.blend: Converted and adapted from `skullarc_arrow.obj`.
   - assets/x_mobs_bug.blend: Converted from `bug.b3d`.
   - assets/x_mobs_glowler.blend: Converted from `glowler.b3d` with reworked 6-track animation suite (idle, walk, run, attack, shoot, death) authored by SaKeL.
-  - models/x_mobs_glowler.glb: glTF 2.0 binary exported with canonical NLA animation tracks (idle, walk, run, attack, shoot, death) authored by SaKeL.
   - assets/x_mobs_golem.blend: Converted from `golem.b3d`.
   - assets/x_mobs_mese_guardian.blend: Converted from `mese_guardian.b3d`.
   - assets/x_mobs_skeleton_swordfish.blend: Converted from `Skeleton_Swordfish.b3d`.
@@ -661,13 +660,18 @@ Copyright (c) 2024 DuckGo.
 - sounds/x_mobs_crystal_guardian_smash.ogg:
   By ElCeejo (MIT License).
   Source: Draconis mod (effects/draconis_slam.ogg).
+
+### Audio & Sound Effects (CC BY-SA 4.0)
 - sounds/x_mobs_crystal_guardian_attack.1.ogg, sounds/x_mobs_crystal_guardian_attack.2.ogg, sounds/x_mobs_crystal_guardian_hurt.1.ogg, sounds/x_mobs_crystal_guardian_idle.1.ogg, sounds/x_mobs_crystal_guardian_idle.2.ogg:
-  By DuckGo (MIT License).
+  By DuckGo (CC BY-SA 4.0).
   Source: Forgotten Monsters Reworked mod (punch_golem.ogg, impact_golem.ogg, damage_golem.ogg, growl_growler.ogg, monster.ogg).
+  License: https://creativecommons.org/licenses/by-sa/4.0/
 - sounds/x_mobs_crystal_guardian_hurt.2.ogg:
-  By DuckGo (MIT License).
+  By DuckGo (CC BY-SA 4.0).
   Source: Ethereal Bosses Reworked mod (ice_colide.ogg).
-### Audio & Sound Effects (Mastered from CC0 & CC-BY Sources)
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+### Audio & Sound Effects (Mastered from CC0 1.0, CC BY 3.0 & CC BY 4.0 Sources)
 Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcoded to mono 44.1 kHz Ogg Vorbis specifically for Luanti by SaKeL:
 
 - sounds/x_mobs_glowler.1.ogg:
@@ -676,7 +680,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/Antimsounds/sounds/556048/
 - sounds/x_mobs_glowler.2.ogg:
   Source: "Dragon_Growl_00.wav" (Sound #270386) by LittleRobotSoundFactory
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/LittleRobotSoundFactory/sounds/270386/
 - sounds/x_mobs_glowler.3.ogg:
   Source: "Dragon: Several roars, growls and snarls" (Sound #479380) by Breviceps
@@ -684,7 +688,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/Breviceps/sounds/479380/
 - sounds/x_mobs_glowler_attack.1.ogg:
   Source: "monster_bites_FINAL_06192025" (Sound #812556) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/812556/
 - sounds/x_mobs_glowler_attack.2.ogg:
   Source: "Beast 9" (Sound #676482) by NearTheAtmoshphere
@@ -692,15 +696,15 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/NearTheAtmoshphere/sounds/676482/
 - sounds/x_mobs_glowler_shoot.1.ogg:
   Source: "Fire-breathing dragon.flac" (Sound #94102) by CGEffex
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/CGEffex/sounds/94102/
 - sounds/x_mobs_glowler_shoot.2.ogg:
   Source: "Fire Whoosh Samples" (Sound #848728) by mikiko850
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/mikiko850/sounds/848728/
 - sounds/x_mobs_glowler_spell.ogg:
   Source: "CD_CONTACT_003FX_Solar_flare.wav" (Sound #706744) by kevp888
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/kevp888/sounds/706744/
 - sounds/x_mobs_glowler_hurt.1.ogg:
   Source: "Dragon Hurt" (Sound #442966) by qubodup
@@ -708,7 +712,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/qubodup/sounds/442966/
 - sounds/x_mobs_glowler_hurt.2.ogg, sounds/x_mobs_glowler_summon.ogg:
   Source: "custom_insomiac_lizard_screeching_pain_sounds_06152025" (Sound #812444) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/812444/
 - sounds/x_mobs_glowler_death.ogg:
   Source: "Dragon Death" (Sound #366096) by bevibeldesign
@@ -724,7 +728,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/qubodup/sounds/200279/
 - sounds/x_mobs_chasm_weaver_spell.ogg:
   Source: "Spider Voice.wav" (Sound #395395) by columbia23
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/columbia23/sounds/395395/
 - sounds/x_mobs_chasm_weaver_setae.ogg:
   Source: "Shooting Whistling Nerf Darts" (Sound #863460) by Robo9418
@@ -740,11 +744,11 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/Kneeling/sounds/473526/
 - sounds/x_mobs_crypt_stalker_attack.1.ogg:
   Source: "custom_shredder_claw_or_small_swing_w_and_without_ringout_movement_sounds_11162024" (Sound #768408) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/768408/
 - sounds/x_mobs_crypt_stalker_attack.2.ogg:
   Source: "TMNT_2012_rwby_or_DMC_inspired_sword_swing_w_heavy_textured_whoosh_and_scrapes_FINAL_06112025" (Sound #811961) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/811961/
 - sounds/x_mobs_crypt_stalker_shriek.ogg:
   Layered, edited, and mastered specifically for Luanti by SaKeL:
@@ -766,7 +770,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/Vrymaa/sounds/775014/
 - sounds/x_mobs_dungeon_brute_idle.1.ogg:
   Source: "Rustling metal parts / plate armor foley" (Sound #541569) by Tyronm123
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Tyronm123/sounds/541569/
 - sounds/x_mobs_dungeon_brute_idle.2.ogg:
   Source: "knight-walking-on-hard-ground.wav" (Sound #511503) by fabian13cz
@@ -778,11 +782,11 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/Hoggington/sounds/536258/
 - sounds/x_mobs_dungeon_brute_punch.2.ogg:
   Source: "Hitting metal.wav" (Sound #168559) by Hornetan1
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
   https://freesound.org/people/Hornetan1/sounds/168559/
 - sounds/x_mobs_dungeon_brute_slam.ogg:
   Source: "heavy_crunchy_bassy_explosion_w_rock_texture_sound_02152026" (Sound #845437) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/845437/
 - sounds/x_mobs_dungeon_brute_throw.ogg:
   Source: "CRWDBatl_Crowd Grunting, Exerting, Metered, Rowing_ShaneVincent_GSC24_BIN-AmbeoVR.wav" (Sound #763939) by ShangusBurger
@@ -790,11 +794,11 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/ShangusBurger/sounds/763939/
 - sounds/x_mobs_dungeon_brute_hurt.1.ogg:
   Source: "Orc Grunt 1" (Sound #738437) by qubodup
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/qubodup/sounds/738437/
 - sounds/x_mobs_dungeon_brute_hurt.2.ogg:
   Source: "Orc Grunt 3" (Sound #738439) by qubodup
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/qubodup/sounds/738439/
 - sounds/x_mobs_dungeon_brute_death.ogg:
   Source: "thud impact wrestling ring heavy wrestler fall on mat +breath exhale.flac" (Sound #454221) by kyles
@@ -802,7 +806,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/kyles/sounds/454221/
 - sounds/x_mobs_heated_sword_idle.1.ogg:
   Source: "FIREBurn_Campfire.Close.Long.Crackling.Flame roar.Squeack.Hiss.Artificial 1_EM" (Sound #730704) by newlocknew
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/newlocknew/sounds/730704/
 - sounds/x_mobs_heated_sword_idle.2.ogg:
   Source: "Glass Screen Protector Breaking & Cracking" (Sound #610933) by unfa
@@ -810,15 +814,15 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/unfa/sounds/610933/
 - sounds/x_mobs_heated_sword_swing.1.ogg, sounds/x_mobs_heated_sword_swing.2.ogg:
   Source: "Magic sword whoosh" (Sound #829361) by hotpin7
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/hotpin7/sounds/829361/
 - sounds/x_mobs_heated_sword_smash.ogg:
   Source: "Custom_explosion_sound_part_2_fate_staynight_09282025" (Sound #827962) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/827962/
 - sounds/x_mobs_heated_sword_shoot.ogg:
   Source: "Fireball Flyby 1b" (Sound #334236) by LiamG_SFX
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/LiamG_SFX/sounds/334236/
 - sounds/x_mobs_heated_sword_spell.ogg:
   Source: "Mud Volcano Field - Salton Sea" (Sound #415608) by RTB45
@@ -826,11 +830,11 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/RTB45/sounds/415608/
 - sounds/x_mobs_heated_sword_hurt.1.ogg:
   Source: "metal_pipe_hit_metal_crowbar_sword_like_or_catnoir_staffbaton_hit_W_ringouts_03092025" (Sound #794249) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/794249/
 - sounds/x_mobs_heated_sword_hurt.2.ogg:
   Source: "Custom_yasmoasa_koyama_heaven_feel_heavy_sword_hit" (Sound #819311) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/819311/
 - sounds/x_mobs_heated_sword_death.ogg:
   Source: "Glass break" (Sound #394039) by glock102020202
@@ -846,7 +850,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/PaulMorek/sounds/196722/
 - sounds/x_mobs_suture_golem_attack.1.ogg:
   Source: "Custom_punch_body_or_body_kick_sound_tmnt_inspired_07292026_FINAL_2.0" (Sound #864997) by Artninja
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/Artninja/sounds/864997/
 - sounds/x_mobs_suture_golem_attack.2.ogg:
   Source: "Heavy Wall Pounding" (Sound #448374) by LunaFarrowe
@@ -866,7 +870,7 @@ Mastered, sliced, trimmed, equalized, peak-normalized to -1.0 dBFS, and transcod
   https://freesound.org/people/tonsil5/sounds/555426/
 - sounds/x_mobs_suture_golem_death.ogg:
   Source: "Body falling to floor 5" (Sound #261298) by JakLocke
-  License: Creative Commons Attribution (CC-BY)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
   https://freesound.org/people/JakLocke/sounds/261298/
 - sounds/x_mobs_void_strider_idle.1.ogg:
   Source: "Drone Like Growling Pad for Dark Ambient" (Sound #845391) by bassimat
